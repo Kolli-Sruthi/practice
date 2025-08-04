@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>User Registration Form</h2>
+    <form action="/submit">
+    Name: <input type="text" name="student name"/><br><br>
+    Password: <input type="password" name="password" required/><br><br>
+    Email: <input type="email" name="email"/><br><br>
+    Age: <input type="number" name="age"min="1"max="100"/><br><br>
+    <!---radio buttons(comment line)-->
+    Gender: <input type="radio" name="gender" value="male"/>male
+     <input type="radio" name="gender" value="female"/>female<br><br>
+    <!---checkboxes--->
+    Hobbies: <input type="checkbox" name="Hobbies" value="reading"/>Reading
+    <input type="checkbox" name="Hobbies" value="painting"/>Painting
+    <input type="checkbox" name="Hobbies" value="drawing"/>drawing
+    <input type="checkbox" name="Hobbies" value="walking"/>walking
+    <input type="checkbox" name="Hobbies" value="running"/>running
+    <input type="checkbox" name="Hobbies" value="pottery"/>pottery
+    <input type="checkbox" name="Hobbies" value="singing"/>singing
+    <input type="checkbox" name="Hobbies" value="sleeping"/>sleeping<br><br>
+    <!--select dropdown-->
+    Branch:
+    <select name="branch">
+        <option value="cse">CSE</option>
+        <option value="ece">ECE</option>
+        <option value="eee">EEE</option>
+        <option value="aids">AIDS</option>
+        <option value="aiml">AIML</option>
+        <option value="csit">CSIT</option>
+    </select><br><br>
+    <!--text area-->
+    Address: <br>
+    <textarea name="address" rows="4" cols="40"></textarea><br><br>
+    <!--file upload-->
+    Upload Resume: <input type="file" name="resume"/>
+    Upload photograph: <input type="file" name="photo"/>
+    Upload signature: <input type="file" name="signature"/><br><br>
+    <!--dob entering-->
+    DOB: <input type="date" name="dob"/><br><br>
+    <!--range-->
+    Satisfaction level: <input type="range" name="feedback"/><br><br>
+    <!--time picker-->
+    Time of birth: <input type="time" name="time"/><br><br>
+    <input type="submit" value="submit">
+    <input type="reset" value="reset">
+    </form>
+</body> 
+</html>
